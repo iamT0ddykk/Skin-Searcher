@@ -1,0 +1,17 @@
+@import url("https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap");
+:root {
+  --page-bg: #0f172a;
+  --panel-bg: #172033;
+  --card-bg: #22304a;
+  --card-bg-hover: #293957;
+  --accent: #22c55e;
+  --accent-hover: #16a34a;
+  --text-primary: #f8fafc;
+  --text-muted: #cbd5e1;
+  --danger: #ef4444;
+  --danger-hover: #dc2626;
+  --shadow: rgba(2, 6, 23, 0.38);
+}
+* {
+  font-family: "Press Start 2P", system-ui;
+}
